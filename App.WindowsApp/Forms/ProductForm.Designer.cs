@@ -262,7 +262,7 @@
             txtName.Location = new Point(146, 3);
             txtName.Name = "txtName";
             txtName.Size = new Size(569, 23);
-            txtName.TabIndex = 7;
+            txtName.TabIndex = 0;
             // 
             // cmbCategory
             // 
@@ -271,7 +271,7 @@
             cmbCategory.Location = new Point(146, 50);
             cmbCategory.Name = "cmbCategory";
             cmbCategory.Size = new Size(569, 23);
-            cmbCategory.TabIndex = 8;
+            cmbCategory.TabIndex = 1;
             // 
             // nuPrice
             // 
@@ -279,7 +279,7 @@
             nuPrice.Location = new Point(146, 97);
             nuPrice.Name = "nuPrice";
             nuPrice.Size = new Size(569, 23);
-            nuPrice.TabIndex = 9;
+            nuPrice.TabIndex = 2;
             // 
             // nuStock
             // 
@@ -287,7 +287,7 @@
             nuStock.Location = new Point(146, 144);
             nuStock.Name = "nuStock";
             nuStock.Size = new Size(569, 23);
-            nuStock.TabIndex = 10;
+            nuStock.TabIndex = 3;
             // 
             // cmbStatus
             // 
@@ -296,16 +296,17 @@
             cmbStatus.Location = new Point(146, 191);
             cmbStatus.Name = "cmbStatus";
             cmbStatus.Size = new Size(569, 23);
-            cmbStatus.TabIndex = 11;
+            cmbStatus.TabIndex = 4;
             // 
             // txtId
             // 
+            txtId.BackColor = SystemColors.Control;
             txtId.Dock = DockStyle.Fill;
             txtId.Location = new Point(146, 238);
             txtId.Name = "txtId";
             txtId.ReadOnly = true;
             txtId.Size = new Size(569, 23);
-            txtId.TabIndex = 12;
+            txtId.TabIndex = 5;
             // 
             // ProductForm
             // 
